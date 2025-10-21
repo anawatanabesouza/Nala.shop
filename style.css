@@ -8,11 +8,11 @@
 }
 
 :root {
-    --cor-primaria: #007bff; /* Azul Vibrante */
-    --cor-secundaria: #ffc107; /* Amarelo (Destaque/Areia) */
-    --cor-texto: #333;
+    --cor-primaria: #55a7ff; /* Azul Vibrante */
+    --cor-secundaria: #ffffff; /* Amarelo (Destaque/Areia) */
+    --cor-texto: #ffffff;
     --cor-fundo: #f4f4f4;
-    --cor-escuro: #333;
+    --cor-escuro: #167afd;
     --cor-sucesso: #28a745;
 }
 
@@ -205,7 +205,7 @@ nav ul a:hover {
 }
 
 .btn-comprar:hover {
-    background-color: #0056b3;
+    background-color: #1888ff;
 }
 
 /* Seção Sobre */
@@ -232,7 +232,7 @@ footer {
     display: flex;
     justify-content: space-between;
     padding-bottom: 30px;
-    border-bottom: 1px solid #444;
+    border-bottom: 1px solid #c916ffb9;
 }
 
 .footer-info, .footer-links, .footer-social {

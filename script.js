@@ -1,10 +1,10 @@
 // Lista de produtos de exemplo
 const produtos = [
-    { id: 1, nome: "Raquete Fibra Carbono Pro", preco: 599.90, desc: "Potência máxima e controle para jogadores avançados.", imagem: "assets/raquete1.jpg" },
-    { id: 2, nome: "Bolas Beach Tennis (Kit 3)", preco: 49.50, desc: "Bolas de feltro de baixa pressão, oficiais para treino e jogo.", imagem: "assets/bolas.jpg" },
-    { id: 3, nome: "Raquetes Iniciante Fibra Vidro", preco: 289.00, desc: "Ideal para quem está começando, leve e fácil de manusear.", imagem: "assets/raquete2.jpg" },
-    { id: 4, nome: "Grip Overgrip Profissional", preco: 25.00, desc: "Aumenta a aderência e absorve o suor, cores variadas.", imagem: "assets/grip.jpg" },
-    { id: 5, nome: "Rede de Beach Tennis Oficial", preco: 180.00, desc: "Rede de polietileno de alta resistência, fácil instalação.", imagem: "assets/rede.jpg" },
+    { id: 1, nome: "Raquete Mormaii Vitoria Marchezini", preco: 2499.00, desc: "A raquete Vitória Marchezini é ideal para jogadores que gostam de raquete leve, porém excelentes controle e potência nos golpes.", imagem: "https://mormaiishop.vtexassets.com/arquivos/ids/4304850-1200-auto?v=638653991041400000&width=1200&height=auto&aspect=true" },
+    { id: 2, nome: "Raquete de Beach Tennis SHOW", preco: 3099.00, desc: "A raquete de beach tennis SHOW, foi desenvolvida para a campeã Sophia Chow e será lançado com caixa dedicada da Heroe’s.", imagem: "https://heroesbrandsport.com.br/wp-content/uploads/2024/06/800x1020_0005_chow_fronte-jpg.webp" },
+    { id: 3, nome: "Raqueteira Mormaii PRO Vitória Marchezini", preco: 978.00, desc: "Está raqueteira permite transportar até 2 raquetes com segurança. Com bolsos e compartimentos extras, você consegue incluir vários outros materiais.", imagem: "https://www.beachtennismormaii.com.br/wp-content/uploads/2024/07/Raqueteira-Vitoria-Marchezini-foto2.jpg" },
+    { id: 4, nome: "Top linha vitória marchezini beach tennis Mormaii 2025", preco: 179.00, desc: "Feito em tecido leve de secagem rápida com proteção uv, ideal para prática de esportes livres ou uso casual.", imagem: "https://mormaiishop.vtexassets.com/arquivos/ids/4307513-1200-auto?v=638696354352930000&width=1200&height=auto&aspect=true" },
+    { id: 5, nome: "Jaqueta feminina linha vitória marchezini Mormaii ", preco: 319.00, desc: " Feito em tecido leve de secagem rápida com proteção uv ideal para prática de esportes livres ou uso casual.", imagem: "https://mormaiishop.vtexassets.com/arquivos/ids/4290397-1200-auto?v=638482877338070000&width=1200&height=auto&aspect=true" },
     // **ADICIONE MAIS PRODUTOS AQUI, MUDANDO OS CAMINHOS DAS IMAGENS**
 ];
 
