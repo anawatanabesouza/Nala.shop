@@ -1,0 +1,319 @@
+/* Importação de Fonte e Reset Básico */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-primaria: #007bff; /* Azul Vibrante */
+    --cor-secundaria: #ffc107; /* Amarelo (Destaque/Areia) */
+    --cor-texto: #333;
+    --cor-fundo: #f4f4f4;
+    --cor-escuro: #333;
+    --cor-sucesso: #28a745;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-primaria);
+}
+
+/* Cabeçalho */
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 10px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul a {
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--cor-secundaria);
+}
+
+/* Banner de Início (IMAGEM PRINCIPAL) */
+.banner-inicio {
+    /* **MUDE ESTE CAMINHO PARA SUA IMAGEM** */
+    background: url('assets/imagem-banner-beach.jpg') no-repeat center center/cover; 
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.banner-inicio::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.45); /* Escurece a imagem para legibilidade */
+}
+
+.banner-inicio .container {
+    position: relative;
+    z-index: 1;
+}
+
+.banner-inicio h2 {
+    font-size: 3.2em;
+    margin-bottom: 10px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.banner-inicio p {
+    font-size: 1.4em;
+    margin-bottom: 30px;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-cta:hover {
+    background-color: #e0a800;
+}
+
+/* Seção de Produtos */
+#produtos {
+    padding-top: 50px;
+}
+
+#produtos h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    color: var(--cor-primaria);
+}
+
+.produtos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.produto-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.produto-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.produto-card h3 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+    color: var(--cor-primaria);
+}
+
+.produto-card p {
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 0.9em;
+    height: 35px; /* Altura fixa para alinhar botões */
+    overflow: hidden;
+}
+
+.produto-card .preco {
+    font-size: 1.6em;
+    color: var(--cor-sucesso);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.btn-comprar {
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-weight: 600;
+    text-transform: uppercase;
+    width: 100%;
+}
+
+.btn-comprar:hover {
+    background-color: #0056b3;
+}
+
+/* Seção Sobre */
+.sobre {
+    background-color: white;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.sobre h2 {
+    color: var(--cor-secundaria);
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--cor-escuro);
+    color: white;
+    padding: 40px 0 10px 0;
+    margin-top: 50px;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #444;
+}
+
+.footer-info, .footer-links, .footer-social {
+    flex-basis: 30%;
+}
+
+.footer-info h3, .footer-links h4, .footer-social h4 {
+    margin-bottom: 15px;
+    color: var(--cor-secundaria);
+}
+
+/* IMAGEM DO RODAPÉ */
+.imagem-rodape img {
+    max-width: 120px;
+    height: auto;
+    margin-top: 15px;
+    filter: invert(100%) brightness(150%); /* Deixa o logo branco ou claro */
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li a {
+    color: #ccc;
+    display: block;
+    margin-bottom: 8px;
+    transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: var(--cor-primaria);
+}
+
+.footer-social a {
+    color: white;
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: var(--cor-secundaria);
+}
+
+.footer-copyright {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.9em;
+    color: #aaa;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 10px;
+        margin-bottom: 5px;
+    }
+    
+    .banner-inicio h2 {
+        font-size: 2.2em;
+    }
+
+    .footer-grid {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    
+    .footer-info, .footer-links, .footer-social {
+        flex-basis: 100%;
+    }
+}
